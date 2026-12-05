@@ -1,0 +1,1017 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<vzome:vZome xmlns:vzome="http://xml.vzome.com/vZome/4.0.0/" buildNumber="118" field="golden" version="7.1">
+  <EditHistory editNumber="805" lastStickyEdit="804">
+    <StrutCreation anchor="0 0 0 0 0 0" dir="green" index="14" len="2 4"/>
+    <SelectManifestation endSegment="1 2 0 1 3 5" startSegment="0 0 0 0 0 0"/>
+    <Midpoint>
+      <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+    </Midpoint>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="1 2 0 1 3 5"/>
+    <SelectNeighbors/>
+    <EndBlock/>
+    <Delete/>
+    <BeginBlock/>
+    <SelectManifestation point="1/2 1 0 1/2 3/2 5/2"/>
+    <SelectManifestation point="0 0 0 0 0 0"/>
+    <EndBlock/>
+    <JoinPoints/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation endSegment="0 0 0 0 0 0" startSegment="1/2 1 0 1/2 3/2 5/2"/>
+    <DeselectAll/>
+    <EndBlock/>
+    <StrutCreation anchor="0 0 0 0 0 0" dir="green" index="0" len="1 2"/>
+    <BeginBlock/>
+    <SelectManifestation endSegment="3/2 5/2 1/2 1 0 -1/2" startSegment="0 0 0 0 0 0"/>
+    <SelectManifestation endSegment="0 0 0 0 0 0" startSegment="1/2 1 0 1/2 3/2 5/2"/>
+    <DeselectAll/>
+    <EndBlock/>
+    <StrutCreation anchor="0 0 0 0 0 0" dir="green" index="12" len="1 2"/>
+    <BeginBlock/>
+    <SelectManifestation endSegment="3/2 5/2 1/2 1 0 1/2" startSegment="0 0 0 0 0 0"/>
+    <SelectManifestation endSegment="0 0 0 0 0 0" startSegment="1/2 1 0 1/2 3/2 5/2"/>
+    <DeselectAll/>
+    <SelectManifestation point="3/2 5/2 1/2 1 0 -1/2"/>
+    <SelectManifestation endSegment="3/2 5/2 1/2 1 0 -1/2" startSegment="0 0 0 0 0 0"/>
+    <EndBlock/>
+    <Delete/>
+    <BeginBlock/>
+    <SelectManifestation point="3/2 5/2 1/2 1 0 1/2"/>
+    <SelectManifestation point="1/2 1 0 1/2 3/2 5/2"/>
+    <EndBlock/>
+    <JoinPoints/>
+    <DeselectAll/>
+    <StrutCreation anchor="3/2 5/2 1/2 1 0 1/2" index="21" len="2 4"/>
+    <BeginBlock/>
+    <SelectManifestation point="0 0 0 0 0 0"/>
+    <SelectManifestation point="1/2 1 0 1/2 3/2 5/2"/>
+    <SelectManifestation point="3/2 5/2 1/2 1 0 1/2"/>
+    <EndBlock/>
+    <NewCentroid/>
+    <ApplyTool copyColors="true" name="bookmark.builtin/ball at origin" selectInputs="true"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="2/3 7/6 1/6 1/2 1/2 1"/>
+    <SelectManifestation point="0 0 0 0 0 0"/>
+    <EndBlock/>
+    <TranslationTool name="tool-0"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="5/2 9/2 -3/2 -2 1 3/2"/>
+    <SelectManifestation endSegment="5/2 9/2 -3/2 -2 1 3/2" startSegment="3/2 5/2 1/2 1 0 1/2"/>
+    <EndBlock/>
+    <Delete/>
+    <SelectAll originLast="true"/>
+    <ApplyTool copyColors="true" deleteInputs="true" name="tool-0"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="0 0 0 0 0 0"/>
+    <EndBlock/>
+    <Delete/>
+    <StrutCreation anchor="5/6 4/3 1/3 1/2 -1/2 -1/2" index="16" len="2 4"/>
+    <ApplyTool copyColors="true" name="bookmark.builtin/ball at origin" selectInputs="true"/>
+    <DeselectAll/>
+    <StrutCreation anchor="0 0 0 0 0 0" dir="yellow" index="21" len="1 1"/>
+    <SelectManifestation endSegment="1 1 -2 -3 0 0" startSegment="0 0 0 0 0 0"/>
+    <RotationTool corrected="true" full="true" name="tool-1" symmetry="icosahedral"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="1 1 -2 -3 0 0"/>
+    <SelectManifestation endSegment="1 1 -2 -3 0 0" startSegment="0 0 0 0 0 0"/>
+    <SelectManifestation point="0 0 0 0 0 0"/>
+    <EndBlock/>
+    <Delete/>
+    <SelectManifestation point="5/6 4/3 -5/3 -7/2 -1/2 -1/2"/>
+    <ApplyTool copyColors="true" name="tool-1" selectInputs="true"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation endSegment="5/6 4/3 -5/3 -7/2 -1/2 -1/2" startSegment="5/6 4/3 1/3 1/2 -1/2 -1/2"/>
+    <EndBlock/>
+    <ApplyTool copyColors="true" name="tool-1" selectInputs="true"/>
+    <DeselectAll/>
+    <StrutCreation anchor="-1/6 -1/6 -1/6 0 1 3/2" index="0" len="2 4"/>
+    <BeginBlock/>
+    <SelectManifestation point="5/6 11/6 -13/6 -3 0 1/2"/>
+    <SelectManifestation point="11/6 23/6 -1/6 0 1 3/2"/>
+    <EndBlock/>
+    <JoinPoints/>
+    <DeselectAll/>
+    <StrutCreation anchor="11/6 23/6 -1/6 0 1 3/2" index="55" len="2 4"/>
+    <BeginBlock/>
+    <SelectManifestation point="5/6 17/6 5/6 2 -1 -3/2"/>
+    <SelectManifestation point="-1/6 -1/6 -1/6 0 1 3/2"/>
+    <DeselectAll/>
+    <EndBlock/>
+    <StrutCreation anchor="11/6 23/6 -1/6 0 1 3/2" index="54" len="2 4"/>
+    <BeginBlock/>
+    <SelectManifestation point="5/6 11/6 11/6 3 0 1/2"/>
+    <SelectManifestation point="-1/6 -1/6 -1/6 0 1 3/2"/>
+    <DeselectAll/>
+    <SelectManifestation point="5/6 17/6 5/6 2 -1 -3/2"/>
+    <SelectManifestation endSegment="5/6 17/6 5/6 2 -1 -3/2" startSegment="11/6 23/6 -1/6 0 1 3/2"/>
+    <EndBlock/>
+    <Delete/>
+    <StrutCreation anchor="11/6 23/6 -1/6 0 1 3/2" index="52" len="2 4"/>
+    <BeginBlock/>
+    <SelectManifestation point="5/6 11/6 11/6 3 0 1/2"/>
+    <SelectManifestation point="17/6 29/6 5/6 2 -1 -3/2"/>
+    <EndBlock/>
+    <JoinPoints/>
+    <DeselectAll/>
+    <StrutCreation anchor="5/6 11/6 11/6 3 0 1/2" index="47" len="2 4"/>
+    <BeginBlock/>
+    <SelectManifestation point="17/6 29/6 5/6 2 -1 -3/2"/>
+    <SelectManifestation point="5/6 11/6 11/6 3 -2 -7/2"/>
+    <EndBlock/>
+    <JoinPoints/>
+    <DeselectAll/>
+    <StrutCreation anchor="11/6 23/6 -1/6 0 1 3/2" index="25" len="2 4"/>
+    <BeginBlock/>
+    <SelectManifestation point="17/6 29/6 5/6 2 -1 -3/2"/>
+    <SelectManifestation point="17/6 29/6 -7/6 -2 -1 -3/2"/>
+    <EndBlock/>
+    <JoinPoints/>
+    <DeselectAll/>
+    <StrutCreation anchor="17/6 29/6 -7/6 -2 -1 -3/2" index="55" len="2 4"/>
+    <StrutCreation anchor="11/6 23/6 -1/6 0 -3 -9/2" index="51" len="2 4"/>
+    <BeginBlock/>
+    <SelectManifestation point="17/6 29/6 5/6 2 -1 -3/2"/>
+    <SelectManifestation point="11/6 23/6 -1/6 0 -3 -9/2"/>
+    <EndBlock/>
+    <JoinPoints/>
+    <DeselectAll/>
+    <StrutCreation anchor="5/6 11/6 11/6 3 0 1/2" index="53" len="2 4"/>
+    <StrutCreation anchor="-7/6 -7/6 5/6 2 -1 -3/2" index="23" len="2 4"/>
+    <StrutCreation anchor="5/6 11/6 11/6 3 -2 -7/2" index="36" len="2 4"/>
+    <BeginBlock/>
+    <SelectManifestation point="-1/6 -1/6 -1/6 0 -3 -9/2"/>
+    <SelectManifestation point="-7/6 -7/6 5/6 2 -1 -3/2"/>
+    <EndBlock/>
+    <JoinPoints/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="-1/6 -1/6 -1/6 0 -3 -9/2"/>
+    <SelectManifestation point="11/6 23/6 -1/6 0 -3 -9/2"/>
+    <EndBlock/>
+    <JoinPoints/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="5/6 11/6 -13/6 -3 0 1/2"/>
+    <SelectManifestation point="17/6 29/6 -7/6 -2 -1 -3/2"/>
+    <EndBlock/>
+    <JoinPoints/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectAll originLast="true"/>
+    <DeselectAll/>
+    <SelectManifestation endSegment="17/6 29/6 -7/6 -2 -1 -3/2" startSegment="17/6 29/6 5/6 2 -1 -3/2"/>
+    <DeselectAll/>
+    <EndBlock/>
+    <StrutCreation anchor="17/6 29/6 -7/6 -2 -1 -3/2" index="53" len="2 4"/>
+    <BeginBlock/>
+    <SelectManifestation point="5/6 11/6 -13/6 -3 -2 -7/2"/>
+    <SelectManifestation point="-1/6 -1/6 -1/6 0 -3 -9/2"/>
+    <EndBlock/>
+    <JoinPoints/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="5/6 11/6 -13/6 -3 -2 -7/2"/>
+    <SelectManifestation point="11/6 23/6 -1/6 0 -3 -9/2"/>
+    <EndBlock/>
+    <JoinPoints/>
+    <DeselectAll/>
+    <StrutCreation anchor="-7/6 -7/6 5/6 2 -1 -3/2" index="16" len="2 4"/>
+    <BeginBlock/>
+    <SelectManifestation point="-1/6 -1/6 -1/6 0 -3 -9/2"/>
+    <SelectManifestation point="-7/6 -7/6 -7/6 -2 -1 -3/2"/>
+    <EndBlock/>
+    <JoinPoints/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="-7/6 -7/6 -7/6 -2 -1 -3/2"/>
+    <SelectManifestation point="5/6 11/6 -13/6 -3 -2 -7/2"/>
+    <EndBlock/>
+    <JoinPoints/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="5/6 11/6 -13/6 -3 -2 -7/2"/>
+    <SelectManifestation point="5/6 11/6 -13/6 -3 0 1/2"/>
+    <EndBlock/>
+    <JoinPoints/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="-7/6 -7/6 -7/6 -2 -1 -3/2"/>
+    <SelectNeighbors/>
+    <EndBlock/>
+    <Delete/>
+    <SelectAll originLast="true"/>
+    <ApplyTool copyColors="true" name="tool-1" selectInputs="true"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation endSegment="5/6 11/6 -13/6 -3 -2 -7/2" startSegment="17/6 29/6 -7/6 -2 -1 -3/2"/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectManifestation endSegment="-1/6 -1/6 -1/6 0 1 3/2" startSegment="5/6 4/3 1/3 1/2 -1/2 -1/2"/>
+    <SelectManifestation endSegment="-2/3 -7/6 -1/6 -1/2 -1/2 -1" startSegment="-1/6 -1/6 -1/6 0 1 3/2"/>
+    <EndBlock/>
+    <setItemColor blue="0" green="0" red="255"/>
+    <BeginBlock/>
+    <SelectManifestation endSegment="-19/6 -14/3 -5/3 -7/2 -1/2 -1/2" startSegment="-7/6 -5/3 -8/3 -9/2 -3/2 -5/2"/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectManifestation endSegment="-7/6 -5/3 4/3 3/2 1/2 3/2" startSegment="-7/6 -5/3 4/3 3/2 -3/2 -5/2"/>
+    <EndBlock/>
+    <setItemColor blue="0" green="255" red="255"/>
+    <AdjustSelectionByClass balls="SELECT" originLast="true" panels="IGNORE" struts="IGNORE"/>
+    <setItemColor blue="255" green="255" red="255"/>
+    <BeginBlock/>
+    <SelectAll originLast="true"/>
+    <DeselectAll/>
+    <SelectAll originLast="true"/>
+    <DeselectAll/>
+    <AdjustSelectionByOrbitLength length="1 2" orbit="green" panels="IGNORE" struts="SELECT" symmetry="icosahedral"/>
+    <SelectNeighbors/>
+    <InvertSelection/>
+    <EndBlock/>
+    <Delete/>
+    <BeginBlock/>
+    <SelectManifestation point="5/6 4/3 1/3 1/2 -1/2 -1/2"/>
+    <DeselectAll/>
+    <SelectAll originLast="true"/>
+    <EndBlock/>
+    <ApplyTool copyColors="true" deleteInputs="true" name="scaling.builtin/scale down"/>
+    <DeselectAll/>
+    <StrutCreation anchor="1/2 5/6 1/6 1/3 0 -1/2" index="2" len="2 4"/>
+    <BeginBlock/>
+    <SelectManifestation point="1/2 5/6 1/6 1/3 2 7/2"/>
+    <SelectManifestation endSegment="1/2 5/6 1/6 1/3 2 7/2" startSegment="1/2 5/6 1/6 1/3 0 -1/2"/>
+    <EndBlock/>
+    <Delete/>
+    <BeginBlock/>
+    <SelectManifestation endSegment="1/2 5/6 1/6 1/3 0 -1/2" startSegment="-1/2 -2/3 -1/3 -1/6 -1/2 -1/2"/>
+    <DeselectAll/>
+    <SelectManifestation endSegment="1/2 5/6 1/6 1/3 0 -1/2" startSegment="-1/2 -2/3 -1/3 -1/6 -1/2 -1/2"/>
+    <DeselectAll/>
+    <EndBlock/>
+    <StrutCreation anchor="-1/2 -2/3 -1/3 -1/6 -1/2 -1/2" dir="green" index="38" len="1 1"/>
+    <BeginBlock/>
+    <SelectManifestation endSegment="-1/2 -2/3 -1/3 -1/6 -1/2 -1/2" startSegment="0 -1/6 1/6 -1/6 1/2 1"/>
+    <SelectManifestation endSegment="-3/2 -5/3 -1/3 -1/6 1/2 1/2" startSegment="-1/2 -2/3 -1/3 -1/6 -1/2 -1/2"/>
+    <DeselectAll/>
+    <EndBlock/>
+    <StrutCreation anchor="-1/2 -2/3 -1/3 -1/6 -1/2 -1/2" dir="green" index="41" len="1 1"/>
+    <BeginBlock/>
+    <SelectManifestation endSegment="-1 -5/3 -1/3 -2/3 0 1" startSegment="-1/2 -2/3 -1/3 -1/6 -1/2 -1/2"/>
+    <SelectManifestation endSegment="-1/2 -2/3 -1/3 -1/6 -1/2 -1/2" startSegment="0 -1/6 1/6 -1/6 1/2 1"/>
+    <DeselectAll/>
+    <SelectManifestation point="-1 -5/3 -1/3 -2/3 0 1"/>
+    <SelectManifestation endSegment="-3/2 -5/3 -1/3 -1/6 1/2 1/2" startSegment="-1/2 -2/3 -1/3 -1/6 -1/2 -1/2"/>
+    <DeselectAll/>
+    <SelectManifestation point="-3/2 -5/3 -1/3 -1/6 1/2 1/2"/>
+    <SelectManifestation endSegment="-3/2 -5/3 -1/3 -1/6 1/2 1/2" startSegment="-1/2 -2/3 -1/3 -1/6 -1/2 -1/2"/>
+    <EndBlock/>
+    <Delete/>
+    <BeginBlock/>
+    <SelectManifestation point="0 -1/6 1/6 -1/6 1/2 1"/>
+    <SelectManifestation point="-1 -5/3 -1/3 -2/3 0 1"/>
+    <EndBlock/>
+    <JoinPoints/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation endSegment="0 -1/6 1/6 -1/6 1/2 1" startSegment="1/2 5/6 1/6 1/3 0 -1/2"/>
+    <SelectManifestation point="1/2 5/6 1/6 1/3 0 -1/2"/>
+    <SelectManifestation endSegment="1/2 5/6 1/6 1/3 0 -1/2" startSegment="-1/2 -2/3 -1/3 -1/6 -1/2 -1/2"/>
+    <EndBlock/>
+    <Delete/>
+    <StrutCreation anchor="-1/2 -2/3 -1/3 -1/6 -1/2 -1/2" index="11" len="2 2"/>
+    <StrutCreation anchor="-1/2 -2/3 -1/3 -1/6 -1/2 -1/2" index="23" len="2 2"/>
+    <BeginBlock/>
+    <SelectManifestation endSegment="1/2 4/3 -1/3 5/6 -3/2 -3/2" startSegment="-1/2 -2/3 -1/3 -1/6 -1/2 -1/2"/>
+    <SelectManifestation endSegment="1/2 4/3 -1/3 5/6 1/2 1/2" startSegment="-1/2 -2/3 -1/3 -1/6 -1/2 -1/2"/>
+    <DeselectAll/>
+    <EndBlock/>
+    <StrutCreation anchor="-1/2 -2/3 -1/3 -1/6 -1/2 -1/2" index="37" len="2 2"/>
+    <StrutCreation anchor="-1/2 -2/3 -1/3 -1/6 -1/2 -1/2" index="16" len="2 2"/>
+    <StrutCreation anchor="-1/2 -2/3 -1/3 -1/6 -1/2 -1/2" index="25" len="2 2"/>
+    <BeginBlock/>
+    <SelectManifestation point="-1/2 -2/3 -1/3 -1/6 -1/2 -1/2"/>
+    <SelectManifestation point="0 -1/6 1/6 -1/6 1/2 1"/>
+    <SelectManifestation point="-1 -5/3 -1/3 -2/3 0 1"/>
+    <EndBlock/>
+    <NewCentroid/>
+    <SelectManifestation point="-1/2 -5/6 -1/6 -1/3 0 1/2"/>
+    <ApplyTool copyColors="true" name="bookmark.builtin/ball at origin" selectInputs="true"/>
+    <TranslationTool name="tool-2"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectAll originLast="true"/>
+    <EndBlock/>
+    <ApplyTool copyColors="true" deleteInputs="true" name="tool-2"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="1/2 5/6 1/6 1/3 0 -1/2"/>
+    <EndBlock/>
+    <Delete/>
+    <StrutCreation anchor="0 0 0 0 0 0" dir="yellow" index="1" len="1 1"/>
+    <SelectManifestation endSegment="-1 -1 2 3 0 0" startSegment="0 0 0 0 0 0"/>
+    <RotationTool corrected="true" full="true" name="tool-3" symmetry="icosahedral"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="-1 -1 2 3 0 0"/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <EndBlock/>
+    <Delete/>
+    <SelectAll originLast="true"/>
+    <ApplyTool copyColors="true" name="tool-3" selectInputs="true"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation endSegment="-1/2 -5/6 -1/6 -1/3 0 1/2" startSegment="1/2 2/3 1/3 1/6 1/2 1/2"/>
+    <SelectManifestation endSegment="-1/2 -5/6 -1/6 -1/3 0 1/2" startSegment="0 1/6 -1/6 1/6 -1/2 -1"/>
+    <SelectManifestation endSegment="0 1/6 -1/6 1/6 -1/2 -1" startSegment="1/2 2/3 1/3 1/6 1/2 1/2"/>
+    <EndBlock/>
+    <BookmarkTool name="tool-4"/>
+    <Hide>
+      <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+    </Hide>
+    <BeginBlock/>
+    <SelectManifestation point="0 7/6 -7/6 -5/6 -3/2 -3"/>
+    <SelectManifestation point="0 1/6 -13/6 -11/6 -1/2 -1"/>
+    <EndBlock/>
+    <JoinPoints/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="0 7/6 -7/6 -5/6 -3/2 -3"/>
+    <SelectManifestation point="1 13/6 -1/6 7/6 -3/2 -2"/>
+    <SelectManifestation point="1 13/6 -1/6 7/6 1/2 0"/>
+    <SelectManifestation point="0 7/6 -7/6 -5/6 1/2 1"/>
+    <SelectManifestation point="0 1/6 -13/6 -11/6 -1/2 -1"/>
+    <EndBlock/>
+    <JoinPoints/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation endSegment="1 13/6 -1/6 7/6 1/2 0" startSegment="1 13/6 -1/6 7/6 -3/2 -2"/>
+    <DeselectAll/>
+    <EndBlock/>
+    <StrutCreation anchor="1 13/6 -1/6 7/6 -3/2 -2" index="8" len="2 2"/>
+    <BeginBlock/>
+    <SelectManifestation point="2 25/6 -1/6 1/6 -1/2 -1"/>
+    <SelectManifestation point="1 13/6 -1/6 7/6 1/2 0"/>
+    <EndBlock/>
+    <JoinPoints/>
+    <DeselectAll/>
+    <StrutCreation anchor="0 1/6 -1/6 1/6 -1/2 -1" dir="red" index="45" len="1 2"/>
+    <SelectManifestation endSegment="-2 -17/6 5/6 13/6 -1/2 -1" startSegment="0 1/6 -1/6 1/6 -1/2 -1"/>
+    <RotationTool corrected="true" full="true" name="tool-5" symmetry="icosahedral"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="-2 -17/6 5/6 13/6 -1/2 -1"/>
+    <SelectManifestation endSegment="-2 -17/6 5/6 13/6 -1/2 -1" startSegment="0 1/6 -1/6 1/6 -1/2 -1"/>
+    <EndBlock/>
+    <Delete/>
+    <StrutCreation anchor="0 7/6 -7/6 -5/6 -3/2 -3" dir="red" index="47" len="1 2"/>
+    <SelectManifestation endSegment="-1 -5/6 -7/6 -5/6 -7/2 -6" startSegment="0 7/6 -7/6 -5/6 -3/2 -3"/>
+    <RotationTool corrected="true" full="true" name="tool-6" symmetry="icosahedral"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="-1 -5/6 -7/6 -5/6 -7/2 -6"/>
+    <SelectManifestation endSegment="-1 -5/6 -7/6 -5/6 -7/2 -6" startSegment="0 7/6 -7/6 -5/6 -3/2 -3"/>
+    <EndBlock/>
+    <Delete/>
+    <BeginBlock/>
+    <SelectManifestation endSegment="0 7/6 -7/6 -5/6 -3/2 -3" startSegment="0 1/6 -1/6 1/6 -1/2 -1"/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <EndBlock/>
+    <ApplyTool copyColors="true" name="tool-5" selectInputs="true"/>
+    <ApplyTool copyColors="true" name="tool-6" selectInputs="true"/>
+    <ApplyTool copyColors="true" name="tool-5" selectInputs="true"/>
+    <ApplyTool copyColors="true" name="tool-6" selectInputs="true"/>
+    <ApplyTool copyColors="true" name="tool-3" selectInputs="true"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="-1/2 -4/3 1/3 -5/6 3/2 3/2"/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <EndBlock/>
+    <BookmarkTool name="tool-7"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="-3/2 -17/6 -1/6 -4/3 -1 -1/2"/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <EndBlock/>
+    <setItemColor blue="0" green="51" red="255"/>
+    <BeginBlock/>
+    <SelectManifestation point="1/2 2/3 1/3 1/6 5/2 5/2"/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <EndBlock/>
+    <setItemColor blue="0" green="255" red="255"/>
+    <AdjustSelectionByClass balls="SELECT" originLast="true" panels="IGNORE" struts="IGNORE"/>
+    <setItemColor blue="255" green="255" red="255"/>
+    <BeginBlock/>
+    <SelectManifestation point="-1/2 -5/6 -1/6 -1/3 0 1/2"/>
+    <SelectManifestation point="1/2 2/3 1/3 1/6 1/2 1/2"/>
+    <DeselectAll/>
+    <SelectManifestation point="1/2 2/3 -5/3 -23/6 1/2 1/2"/>
+    <SelectManifestation point="1 13/6 -13/6 -17/6 1/2 0"/>
+    <DeselectAll/>
+    <SelectAll originLast="true"/>
+    <DeselectAll/>
+    <SelectAll originLast="true"/>
+    <EndBlock/>
+    <Delete/>
+    <ApplyTool copyColors="true" name="bookmark.builtin/ball at origin" selectInputs="true"/>
+    <DeselectAll/>
+    <StrutCreation anchor="0 0 0 0 0 0" dir="red" index="45" len="1 2"/>
+    <SelectManifestation point="-2 -3 1 2 0 0"/>
+    <Symmetry>
+      <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+    </Symmetry>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="0 0 2 3 1 2"/>
+    <SelectManifestation point="-2 -3 1 2 0 0"/>
+    <EndBlock/>
+    <JoinPoints/>
+    <Symmetry>
+      <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+    </Symmetry>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation endSegment="-2 -3 1 2 0 0" startSegment="0 0 0 0 0 0"/>
+    <EndBlock/>
+    <Delete/>
+    <BeginBlock/>
+    <SelectManifestation endSegment="-2 -3 1 2 0 0" startSegment="0 0 2 3 1 2"/>
+    <DeselectAll/>
+    <SelectAll originLast="true"/>
+    <EndBlock/>
+    <ApplyTool copyColors="true" deleteInputs="true" name="scaling.builtin/scale down"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="0 0 0 0 0 0"/>
+    <DeselectAll/>
+    <SelectManifestation point="-1 -2 1 1 0 0"/>
+    <SelectManifestation point="0 0 1 2 -1 -1"/>
+    <EndBlock/>
+    <NewCentroid/>
+    <BeginBlock/>
+    <SelectManifestation point="0 0 1 2 1 1"/>
+    <SelectManifestation point="-1/2 -1 1 3/2 -1/2 -1/2"/>
+    <DeselectAll/>
+    <SelectManifestation point="-1/2 -1 1 3/2 -1/2 -1/2"/>
+    <SelectManifestation point="0 0 1 2 1 1"/>
+    <EndBlock/>
+    <NewCentroid/>
+    <BeginBlock/>
+    <SelectManifestation point="-1/4 -1/2 1 7/4 1/4 1/4"/>
+    <SelectManifestation point="0 0 1 2 1 1"/>
+    <EndBlock/>
+    <NewCentroid/>
+    <SelectManifestation point="-1/4 -1/2 1 7/4 1/4 1/4"/>
+    <Delete/>
+    <BeginBlock/>
+    <SelectManifestation point="-1/8 -1/4 1 15/8 5/8 5/8"/>
+    <SelectManifestation point="0 0 1 2 1 1"/>
+    <EndBlock/>
+    <NewCentroid/>
+    <SelectManifestation point="-1/8 -1/4 1 15/8 5/8 5/8"/>
+    <Delete/>
+    <BeginBlock/>
+    <SelectManifestation point="0 0 1 2 1 1"/>
+    <SelectManifestation point="-1/16 -1/8 1 31/16 13/16 13/16"/>
+    <EndBlock/>
+    <TranslationTool name="tool-8"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="-1/16 -1/8 1 31/16 13/16 13/16"/>
+    <EndBlock/>
+    <Delete/>
+    <SelectManifestation point="-1/2 -1 1 3/2 -1/2 -1/2"/>
+    <Delete/>
+    <SelectAll originLast="true"/>
+    <BookmarkTool name="tool-9"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectAll originLast="true"/>
+    <EndBlock/>
+    <ApplyTool copyColors="true" deleteInputs="true" name="tool-8"/>
+    <ApplyTool copyColors="true" deleteInputs="true" name="tool-8"/>
+    <ApplyTool copyColors="true" deleteInputs="true" name="tool-8"/>
+    <ApplyTool copyColors="true" deleteInputs="true" name="tool-8"/>
+    <ApplyTool copyColors="true" deleteInputs="true" name="tool-8"/>
+    <DeselectAll/>
+    <ApplyTool copyColors="true" name="tool-9" selectInputs="true"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="-21/16 -21/8 1 11/16 -15/16 -15/16"/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <EndBlock/>
+    <ApplyTool copyColors="true" deleteInputs="true" name="tool-8"/>
+    <ApplyTool copyColors="true" deleteInputs="true" name="tool-8"/>
+    <ApplyTool copyColors="true" deleteInputs="true" name="tool-8"/>
+    <ApplyTool copyColors="true" deleteInputs="true" name="tool-8"/>
+    <ApplyTool copyColors="true" deleteInputs="true" name="tool-8"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="-13/8 -13/4 1 3/8 -15/8 -15/8"/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <EndBlock/>
+    <ApplyTool copyColors="true" deleteInputs="true" name="tool-8"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="0 0 0 0 0 0"/>
+    <EndBlock/>
+    <Delete/>
+    <SelectManifestation point="-5/16 -5/8 0 -5/16 -15/16 -15/16"/>
+    <Delete/>
+    <ApplyTool copyColors="true" name="bookmark.builtin/ball at origin" selectInputs="true"/>
+    <ApplyTool copyColors="true" deleteInputs="true" name="tool-8"/>
+    <ApplyTool copyColors="true" name="bookmark.builtin/ball at origin" selectInputs="true"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="0 0 0 0 0 0"/>
+    <SelectManifestation point="-1/16 -1/8 0 -1/16 -3/16 -3/16"/>
+    <DeselectAll/>
+    <SelectManifestation point="-1/16 -1/8 0 -1/16 -3/16 -3/16"/>
+    <SelectManifestation point="0 0 0 0 0 0"/>
+    <EndBlock/>
+    <NewCentroid/>
+    <SelectManifestation point="-1/16 -1/8 0 -1/16 -3/16 -3/16"/>
+    <Delete/>
+    <BeginBlock/>
+    <SelectManifestation point="-1/32 -1/16 0 -1/32 -3/32 -3/32"/>
+    <SelectManifestation point="0 0 0 0 0 0"/>
+    <EndBlock/>
+    <TranslationTool name="tool-10"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="-1/32 -1/16 0 -1/32 -3/32 -3/32"/>
+    <SelectManifestation point="0 0 0 0 0 0"/>
+    <EndBlock/>
+    <Delete/>
+    <BeginBlock/>
+    <SelectManifestation point="-27/16 -27/8 1 5/16 -33/16 -33/16"/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <DeselectAll/>
+    <SelectManifestation point="0 0 1 2 -1 -1"/>
+    <SelectManifestation point="-11/16 -11/8 1 21/16 -17/16 -17/16"/>
+    <EndBlock/>
+    <JoinPoints/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="-11/16 -11/8 1 21/16 -17/16 -17/16"/>
+    <SelectManifestation point="0 0 1 2 -1 -1"/>
+    <EndBlock/>
+    <NewCentroid/>
+    <SelectManifestation point="-11/32 -11/16 1 53/32 -33/32 -33/32"/>
+    <Delete/>
+    <BeginBlock/>
+    <SelectManifestation endSegment="-11/16 -11/8 1 21/16 -17/16 -17/16" startSegment="0 0 1 2 -1 -1"/>
+    <DeselectAll/>
+    <SelectManifestation point="1 2 -1 -1 0 0"/>
+    <SelectManifestation point="0 0 -1 -2 -1 -1"/>
+    <EndBlock/>
+    <Midpoint>
+      <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+    </Midpoint>
+    <NewCentroid/>
+    <BeginBlock/>
+    <SelectManifestation point="1/2 1 -1 -3/2 -1/2 -1/2"/>
+    <SelectManifestation point="0 0 1 2 -1 -1"/>
+    <SelectManifestation point="-11/16 -11/8 1 21/16 -17/16 -17/16"/>
+    <EndBlock/>
+    <Polygon>
+      <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+    </Polygon>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation>
+      <polygonVertex at="1/2 1 -1 -3/2 -1/2 -1/2"/>
+      <polygonVertex at="0 0 1 2 -1 -1"/>
+      <polygonVertex at="-11/16 -11/8 1 21/16 -17/16 -17/16"/>
+    </SelectManifestation>
+    <EndBlock/>
+    <ShowNormals/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation endSegment="-9/32 -3/16 47/96 73/96 -1/6 25/48" startSegment="-1/16 -1/8 1/3 29/48 -41/48 -41/48"/>
+    <SelectManifestation endSegment="-11/16 -11/8 1 21/16 -17/16 -17/16" startSegment="0 0 1 2 -1 -1"/>
+    <DeselectAll/>
+    <SelectManifestation>
+      <polygonVertex at="1/2 1 -1 -3/2 -1/2 -1/2"/>
+      <polygonVertex at="0 0 1 2 -1 -1"/>
+      <polygonVertex at="-11/16 -11/8 1 21/16 -17/16 -17/16"/>
+    </SelectManifestation>
+    <EndBlock/>
+    <Delete/>
+    <BeginBlock/>
+    <SelectManifestation point="0 0 1 2 -1 -1"/>
+    <SelectManifestation point="-11/16 -11/8 1 21/16 -17/16 -17/16"/>
+    <EndBlock/>
+    <NewCentroid/>
+    <BeginBlock/>
+    <SelectManifestation point="-9/32 -3/16 47/96 73/96 -1/6 25/48"/>
+    <SelectManifestation point="-11/32 -11/16 1 53/32 -33/32 -33/32"/>
+    <EndBlock/>
+    <TranslationTool name="tool-11"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="-9/32 -3/16 47/96 73/96 -1/6 25/48"/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <EndBlock/>
+    <ApplyTool copyColors="true" deleteInputs="true" name="tool-11"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="-11/32 -11/16 1 53/32 -33/32 -33/32"/>
+    <EndBlock/>
+    <Delete/>
+    <SelectManifestation endSegment="-11/16 -11/8 1 21/16 -17/16 -17/16" startSegment="0 0 1 2 -1 -1"/>
+    <ApplyTool copyColors="true" name="tool-3" selectInputs="true"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation endSegment="3/8 3/4 1 19/8 0 0" startSegment="0 0 1 2 1 1"/>
+    <EndBlock/>
+    <Delete/>
+    <SelectManifestation endSegment="-11/16 -11/8 1 21/16 17/16 17/16" startSegment="-1 -2 1 1 0 0"/>
+    <ShowVertices/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="-11/16 -11/8 1 21/16 17/16 17/16"/>
+    <SelectManifestation point="0 0 1 2 -1 -1"/>
+    <EndBlock/>
+    <TranslationTool name="tool-12"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation endSegment="-11/16 -11/8 1 21/16 17/16 17/16" startSegment="-1 -2 1 1 0 0"/>
+    <SelectManifestation point="-11/16 -11/8 1 21/16 17/16 17/16"/>
+    <SelectManifestation point="-1 -2 1 1 0 0"/>
+    <EndBlock/>
+    <ApplyTool copyColors="true" deleteInputs="true" name="tool-12"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation endSegment="-1 -2 1 1 0 0" startSegment="-1 -1 0 0 1 2"/>
+    <EndBlock/>
+    <ShowVertices/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="-5/16 -5/8 1 27/16 -33/16 -33/16"/>
+    <EndBlock/>
+    <Delete/>
+    <BeginBlock/>
+    <SelectManifestation endSegment="0 0 1 2 -1 -1" startSegment="-5/16 -5/8 1 27/16 -33/16 -33/16"/>
+    <SelectManifestation endSegment="-11/32 -11/16 1 53/32 -33/32 -33/32" startSegment="-1/8 -5/8 27/32 3/2 -55/32 -77/32"/>
+    <DeselectAll/>
+    <SelectManifestation endSegment="0 0 1 2 -1 -1" startSegment="-5/16 -5/8 1 27/16 -33/16 -33/16"/>
+    <SelectManifestation endSegment="-11/16 -11/8 1 21/16 -17/16 -17/16" startSegment="0 0 1 2 -1 -1"/>
+    <DeselectAll/>
+    <SelectManifestation point="0 0 1 2 -1 -1"/>
+    <SelectManifestation point="-11/16 -11/8 1 21/16 -17/16 -17/16"/>
+    <SelectManifestation point="-27/16 -27/8 1 5/16 -33/16 -33/16"/>
+    <DeselectAll/>
+    <SelectManifestation endSegment="-11/32 -11/16 1 53/32 -33/32 -33/32" startSegment="-1/8 -5/8 27/32 3/2 -55/32 -77/32"/>
+    <EndBlock/>
+    <Delete/>
+    <BeginBlock/>
+    <SelectManifestation endSegment="-11/16 -11/8 1 21/16 -17/16 -17/16" startSegment="0 0 1 2 -1 -1"/>
+    <SelectManifestation endSegment="0 0 1 2 -1 -1" startSegment="-5/16 -5/8 1 27/16 -33/16 -33/16"/>
+    <DeselectAll/>
+    <SelectManifestation point="-1/8 -5/8 27/32 3/2 -55/32 -77/32"/>
+    <EndBlock/>
+    <Delete/>
+    <SelectManifestation endSegment="0 0 1 2 -1 -1" startSegment="-5/16 -5/8 1 27/16 -33/16 -33/16"/>
+    <ShowVertices/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="-11/16 -11/8 1 21/16 -17/16 -17/16"/>
+    <SelectManifestation point="-5/16 -5/8 1 27/16 -33/16 -33/16"/>
+    <SelectManifestation point="0 0 1 2 -1 -1"/>
+    <EndBlock/>
+    <NewCentroid/>
+    <ApplyTool copyColors="true" name="bookmark.builtin/ball at origin" selectInputs="true"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="-1/3 -2/3 1 5/3 -11/8 -11/8"/>
+    <SelectManifestation point="0 0 0 0 0 0"/>
+    <EndBlock/>
+    <TranslationTool name="tool-13"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectAll originLast="true"/>
+    <EndBlock/>
+    <ApplyTool copyColors="true" deleteInputs="true" name="tool-13"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="1/3 2/3 -1 -5/3 11/8 11/8"/>
+    <EndBlock/>
+    <Delete/>
+    <StrutCreation anchor="0 0 0 0 0 0" dir="yellow" index="1" len="1 1"/>
+    <SelectManifestation endSegment="-1 -1 2 3 0 0" startSegment="0 0 0 0 0 0"/>
+    <RotationTool corrected="true" full="true" name="tool-14" symmetry="icosahedral"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="-1 -1 2 3 0 0"/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <EndBlock/>
+    <Delete/>
+    <BeginBlock/>
+    <SelectManifestation endSegment="-17/48 -17/24 0 -17/48 5/16 5/16" startSegment="1/3 2/3 0 1/3 3/8 3/8"/>
+    <SelectManifestation endSegment="1/3 2/3 0 1/3 3/8 3/8" startSegment="1/48 1/24 0 1/48 -11/16 -11/16"/>
+    <EndBlock/>
+    <Delete/>
+    <SelectManifestation point="1/48 1/24 0 1/48 -11/16 -11/16"/>
+    <Delete/>
+    <SelectAll originLast="true"/>
+    <ApplyTool copyColors="true" name="tool-14" selectInputs="true"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation endSegment="1/3 2/3 0 1/3 3/8 3/8" startSegment="1/3 2/3 0 1/3 19/8 19/8"/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <EndBlock/>
+    <setItemColor blue="0" green="0" red="255"/>
+    <BeginBlock/>
+    <SelectManifestation endSegment="1/48 1/24 0 1/48 -11/16 -11/16" startSegment="49/48 49/24 0 49/48 -27/16 -27/16"/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <SelectNeighbors/>
+    <EndBlock/>
+    <setItemColor blue="51" green="255" red="255"/>
+    <AdjustSelectionByClass balls="SELECT" originLast="true" panels="IGNORE" struts="IGNORE"/>
+    <MapToColor colorMapper="SystemColorMap" symmetry="icosahedral"/>
+    <SelectManifestation point="5/6 5/3 -2 -19/6 7/8 7/8"/>
+    <ApplyTool copyColors="true" name="tool-14" selectInputs="true"/>
+    <Delete/>
+    <AdjustSelectionByClass balls="SELECT" originLast="true" panels="IGNORE" struts="IGNORE"/>
+    <NewCentroid/>
+    <SelectManifestation point="1/3 2/3 -1 -5/3 0 0"/>
+    <ApplyTool copyColors="true" name="bookmark.builtin/ball at origin" selectInputs="true"/>
+    <TranslationTool name="tool-15"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="1/3 2/3 -1 -5/3 0 0"/>
+    <EndBlock/>
+    <Delete/>
+    <SelectAll originLast="true"/>
+    <ApplyTool copyColors="true" deleteInputs="true" name="tool-15"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="-1/3 -2/3 1 5/3 0 0"/>
+    <EndBlock/>
+    <Delete/>
+    <BeginBlock/>
+    <SelectAll originLast="true"/>
+    <DeselectAll/>
+    <SelectManifestation point="11/16 11/8 1 43/16 -27/16 -27/16"/>
+    <SelectManifestation point="27/16 27/8 1 27/16 -11/16 -11/16"/>
+    <SelectManifestation point="27/16 19/8 0 11/16 -27/16 -43/16"/>
+    <SelectNeighbors/>
+    <SelectManifestation point="27/16 27/8 -1 -5/16 -11/16 -11/16"/>
+    <SelectManifestation endSegment="27/16 27/8 -1 -5/16 -11/16 -11/16" startSegment="11/16 11/8 -1 -21/16 5/16 5/16"/>
+    <SelectManifestation endSegment="27/16 19/8 0 11/16 5/16 21/16" startSegment="27/16 27/8 -1 -5/16 -11/16 -11/16"/>
+    <SelectManifestation endSegment="27/16 27/8 -1 -5/16 -11/16 -11/16" startSegment="11/16 11/8 -1 -21/16 -27/16 -27/16"/>
+    <EndBlock/>
+    <Branch>
+      <ApplyTool copyColors="true" name="tool-14" selectInputs="true"/>
+      <BookmarkTool name="tool-16"/>
+      <Branch>
+        <Hide>
+          <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+        </Hide>
+        <BeginBlock/>
+        <SelectManifestation point="11/16 11/8 1 43/16 5/16 5/16"/>
+        <SelectManifestation point="27/16 19/8 0 11/16 5/16 21/16"/>
+        <SelectManifestation point="-5/16 3/8 0 11/16 -27/16 -43/16"/>
+        <SelectManifestation point="11/16 11/8 -1 -21/16 -27/16 -27/16"/>
+        <SelectNeighbors/>
+        <EndBlock/>
+        <ApplyTool copyColors="true" name="tool-14" selectInputs="true"/>
+        <BookmarkTool name="tool-17"/>
+        <Hide>
+          <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+        </Hide>
+        <BeginBlock/>
+        <SelectManifestation point="5/16 5/8 -1 -27/16 -11/16 -11/16"/>
+        <SelectManifestation point="11/16 11/8 -1 -21/16 5/16 5/16"/>
+        <SelectManifestation point="0 0 -1 -2 3/8 3/8"/>
+        <SelectNeighbors/>
+        <EndBlock/>
+        <BookmarkTool name="tool-18"/>
+        <Hide>
+          <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+        </Hide>
+        <Snapshot id="0"/>
+        <ApplyTool copyColors="true" name="tool-18" selectInputs="true"/>
+        <Snapshot id="1"/>
+        <DeselectAll/>
+        <Snapshot id="2"/>
+        <Branch>
+          <ApplyTool copyColors="true" name="tool-17" selectInputs="true"/>
+          <Snapshot id="3"/>
+          <DeselectAll/>
+          <Snapshot id="4"/>
+        </Branch>
+      </Branch>
+    </Branch>
+    <DeselectAll/>
+    <ApplyTool copyColors="true" name="tool-16" selectInputs="true"/>
+    <DeselectAll/>
+    <Snapshot id="5"/>
+    <ApplyTool copyColors="true" name="tool-16" selectInputs="true"/>
+    <Snapshot id="6"/>
+    <Branch>
+      <Hide>
+        <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+      </Hide>
+      <ApplyTool copyColors="true" name="tool-17" selectInputs="true"/>
+      <Snapshot id="7"/>
+      <Branch>
+        <Hide>
+          <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+        </Hide>
+        <Snapshot id="8"/>
+      </Branch>
+      <DeselectAll/>
+      <Snapshot id="9"/>
+      <ApplyTool copyColors="true" name="tool-17" selectInputs="true"/>
+      <Snapshot id="10"/>
+    </Branch>
+    <DeselectAll/>
+  </EditHistory>
+  <notes>
+    <page snapshot="0" title="">
+      <ViewModel distance="44.20683670043945" far="88.41349029541016" near="0.11051717400550842" parallel="false" stereoAngle="0.0" width="19.893062591552734">
+        <LookAtPoint x="0.0" y="0.0" z="0.0"/>
+        <UpDirection x="-0.257108598947525" y="0.8641466498374939" z="0.43260473012924194"/>
+        <LookDirection x="0.589767575263977" y="-0.21431386470794678" z="0.7786165475845337"/>
+      </ViewModel>
+      <content xml:space="preserve">All struts are B0. Colors only show components. Pay attention to strut directions</content>
+    </page>
+    <page snapshot="1" title="">
+      <ViewModel distance="44.20683670043945" far="88.41349029541016" near="0.11051717400550842" parallel="false" stereoAngle="0.0" width="19.893062591552734">
+        <LookAtPoint x="0.0" y="0.0" z="0.0"/>
+        <UpDirection x="-0.23403725028038025" y="0.9227291941642761" z="0.3062710165977478"/>
+        <LookDirection x="0.4266747534275055" y="-0.18558204174041748" z="0.8851616978645325"/>
+      </ViewModel>
+      <content xml:space="preserve"/>
+    </page>
+    <page snapshot="2" title="">
+      <ViewModel distance="44.20683670043945" far="88.41349029541016" near="0.11051717400550842" parallel="false" stereoAngle="0.0" width="19.893062591552734">
+        <LookAtPoint x="0.0" y="0.0" z="0.0"/>
+        <UpDirection x="-0.23403725028038025" y="0.9227291941642761" z="0.3062710165977478"/>
+        <LookDirection x="0.4266747534275055" y="-0.18558204174041748" z="0.8851616978645325"/>
+      </ViewModel>
+      <content xml:space="preserve">Friction holds the structure together. The components can still move a bit. The structure has 3-fold rotational symmetry</content>
+    </page>
+    <page snapshot="10" title="">
+      <ViewModel distance="64.64297485351562" far="129.28570556640625" near="0.16160757839679718" parallel="false" stereoAngle="0.0" width="29.089323043823242">
+        <LookAtPoint x="0.0" y="0.0" z="0.0"/>
+        <UpDirection x="-0.10572907328605652" y="0.8125994801521301" z="0.5731586217880249"/>
+        <LookDirection x="0.436876505613327" y="-0.47982415556907654" z="0.7608611583709717"/>
+      </ViewModel>
+      <content xml:space="preserve"/>
+    </page>
+    <page snapshot="9" title="">
+      <ViewModel distance="64.64297485351562" far="129.28570556640625" near="0.16160757839679718" parallel="false" stereoAngle="0.0" width="29.089323043823242">
+        <LookAtPoint x="0.0" y="0.0" z="0.0"/>
+        <UpDirection x="-0.10572907328605652" y="0.8125994801521301" z="0.5731586217880249"/>
+        <LookDirection x="0.436876505613327" y="-0.47982415556907654" z="0.7608611583709717"/>
+      </ViewModel>
+      <content xml:space="preserve">Pay attention to which strut goes through which hole. The structure is stable with a snug fit</content>
+    </page>
+    <page snapshot="6" title="">
+      <ViewModel distance="65.9488525390625" far="131.8974609375" near="0.16487227380275726" parallel="false" stereoAngle="0.0" width="29.67696762084961">
+        <LookAtPoint x="0.0" y="0.0" z="0.0"/>
+        <UpDirection x="-0.10572907328605652" y="0.8125994801521301" z="0.5731586217880249"/>
+        <LookDirection x="0.436876505613327" y="-0.47982415556907654" z="0.7608611583709717"/>
+      </ViewModel>
+      <content xml:space="preserve"/>
+    </page>
+    <page snapshot="5" title="">
+      <ViewModel distance="65.9488525390625" far="131.8974609375" near="0.16487227380275726" parallel="false" stereoAngle="0.0" width="29.67696762084961">
+        <LookAtPoint x="0.0" y="0.0" z="0.0"/>
+        <UpDirection x="-0.10572907328605652" y="0.8125994801521301" z="0.5731586217880249"/>
+        <LookDirection x="0.436876505613327" y="-0.47982415556907654" z="0.7608611583709717"/>
+      </ViewModel>
+      <content xml:space="preserve">Finished</content>
+    </page>
+  </notes>
+  <sceneModel ambientLight="41,41,41" background="175,200,220">
+    <directionalLight color="235,235,228" x="1.0" y="-1.0" z="-1.0"/>
+    <directionalLight color="228,228,235" x="-1.0" y="0.0" z="0.0"/>
+    <directionalLight color="30,30,30" x="0.0" y="0.0" z="-1.0"/>
+  </sceneModel>
+  <Viewing>
+    <ViewModel distance="125.07073211669922" far="250.1409454345703" near="0.3126770257949829" parallel="false" stereoAngle="0.0" width="56.28179168701172">
+      <LookAtPoint x="0.0" y="0.0" z="0.0"/>
+      <UpDirection x="0.2951400876045227" y="0.5133331418037415" z="0.8058432936668396"/>
+      <LookDirection x="0.5315138697624207" y="-0.7890744805335999" z="0.3079850673675537"/>
+    </ViewModel>
+  </Viewing>
+  <SymmetrySystem name="icosahedral" renderingStyle="lifelike">
+    <Direction color="0,142,194" name="blue" orbit="[[0,0,1],[0,0,1]]"/>
+    <Direction color="0,153,63" name="green" orbit="[[2,-1,1],[5,-3,1]]"/>
+    <Direction color="154,117,74" name="sand" orbit="[[-8,5,1],[5,-3,1]]"/>
+    <Direction color="255,255,255" name="1" orbit="[[-17,12,22],[-5,5,22]]" prototype="17/16 -3/4 -5/16 5/16 11/8 0"/>
+    <Direction color="18,73,48" name="spruce" orbit="[[-5,4,11],[-5,4,11]]"/>
+    <Direction color="255,255,255" name="0" orbit="[[2,-1,1],[-1,1,11]]" prototype="5/16 5/16 5/16 0 0 -17/16"/>
+    <Direction color="217,18,24" name="red" orbit="[[-1,1,1],[0,0,1]]"/>
+    <Direction color="255,126,106" name="coral" orbit="[[-3,2,2],[-1,1,2]]"/>
+    <Direction color="50,50,50" name="black" orbit="[[-2,3,11],[-7,5,11]]"/>
+    <Direction color="117,0,50" name="maroon" orbit="[[5,-3,1],[0,0,1]]"/>
+    <Direction color="255,179,26" name="yellow" orbit="[[0,0,1],[2,-1,1]]"/>
+    <Direction color="239,245,61" name="sulfur" orbit="[[-1,1,3],[0,0,1]]"/>
+    <Direction color="255,51,143" name="rose" orbit="[[0,0,1],[-4,3,5]]"/>
+    <Direction color="0,179,161" name="turquoise" orbit="[[2,-1,2],[-3,2,2]]"/>
+    <Direction color="116,195,0" name="apple" orbit="[[2,-1,3],[-1,1,3]]"/>
+    <Direction color="136,37,0" name="cinnamon" orbit="[[5,-3,2],[2,-1,2]]"/>
+    <Direction color="125,54,211" name="purple" orbit="[[2,-1,1],[0,0,1]]"/>
+    <Direction color="235,82,0" name="orange" orbit="[[-4,3,5],[3,-1,5]]"/>
+    <Direction color="0,0,153" name="navy" orbit="[[-1,1,2],[2,-1,2]]"/>
+    <Direction color="107,53,26" name="brown" orbit="[[2,-1,3],[5,-3,3]]"/>
+    <Direction color="175,135,255" name="lavender" orbit="[[-3,2,1],[-3,2,1]]"/>
+    <Direction color="100,113,0" name="olive" orbit="[[3,-1,5],[0,0,1]]"/>
+  </SymmetrySystem>
+  <OtherSymmetries>
+    <SymmetrySystem name="octahedral" renderingStyle="trapezoids">
+      <Direction color="0,142,194" name="blue" orbit="[[0,0,1],[0,0,1]]"/>
+      <Direction color="175,135,255" name="lavender" orbit="[[1,2,1],[-1,0,1]]"/>
+      <Direction color="0,179,161" name="turquoise" orbit="[[-1,2,1],[1,-2,1]]"/>
+      <Direction color="50,50,50" name="black" orbit="[[0,1,1],[1,-1,1]]"/>
+      <Direction color="0,153,63" name="green" orbit="[[0,0,1],[-1,0,1]]"/>
+      <Direction color="100,113,0" name="olive" orbit="[[1,0,1],[3,-2,1]]"/>
+      <Direction color="117,0,50" name="maroon" orbit="[[-1,2,1],[1,0,1]]"/>
+      <Direction color="107,53,26" name="brown" orbit="[[1,0,1],[-2,0,1]]"/>
+      <Direction color="255,179,26" name="yellow" orbit="[[1,0,1],[-1,0,1]]"/>
+      <Direction color="217,18,24" name="red" orbit="[[-1,1,1],[0,0,1]]"/>
+      <Direction color="125,54,211" name="purple" orbit="[[0,0,1],[2,-1,1]]"/>
+    </SymmetrySystem>
+  </OtherSymmetries>
+  <Tools>
+    <Tool copyColors="true" deleteInputs="true" hidden="true" id="tool-0" label="translation 0" order="0" selectInputs="false"/>
+    <Tool copyColors="true" deleteInputs="false" hidden="true" id="tool-1" label="axial symmetry 1" order="1" selectInputs="true"/>
+    <Tool copyColors="true" deleteInputs="true" id="tool-10" label="translation 10" order="10" selectInputs="false"/>
+    <Tool copyColors="true" deleteInputs="true" id="tool-11" label="translation 11" order="11" selectInputs="false"/>
+    <Tool copyColors="true" deleteInputs="true" id="tool-12" label="translation 12" order="12" selectInputs="false"/>
+    <Tool copyColors="true" deleteInputs="true" id="tool-13" label="translation 13" order="13" selectInputs="false"/>
+    <Tool copyColors="true" deleteInputs="false" id="tool-14" label="axial symmetry 14" order="14" selectInputs="true"/>
+    <Tool copyColors="true" deleteInputs="true" id="tool-15" label="translation 15" order="15" selectInputs="false"/>
+    <Tool copyColors="true" deleteInputs="false" id="tool-16" label="bookmark 16" order="16" selectInputs="true"/>
+    <Tool copyColors="true" deleteInputs="false" id="tool-17" label="bookmark 17" order="17" selectInputs="true"/>
+    <Tool copyColors="true" deleteInputs="false" id="tool-18" label="bookmark 18" order="18" selectInputs="true"/>
+    <Tool copyColors="true" deleteInputs="true" id="tool-2" label="translation 2" order="2" selectInputs="false"/>
+    <Tool copyColors="true" deleteInputs="false" hidden="true" id="tool-3" label="axial symmetry 3" order="3" selectInputs="true"/>
+    <Tool copyColors="true" deleteInputs="false" hidden="true" id="tool-4" label="bookmark 4" order="4" selectInputs="true"/>
+    <Tool copyColors="true" deleteInputs="false" hidden="true" id="tool-5" label="axial symmetry 5" order="5" selectInputs="true"/>
+    <Tool copyColors="true" deleteInputs="false" hidden="true" id="tool-6" label="axial symmetry 6" order="6" selectInputs="true"/>
+    <Tool copyColors="true" deleteInputs="false" hidden="true" id="tool-7" label="bookmark 7" order="7" selectInputs="true"/>
+    <Tool copyColors="true" deleteInputs="true" id="tool-8" label="translation 8" order="8" selectInputs="false"/>
+    <Tool copyColors="true" deleteInputs="false" id="tool-9" label="bookmark 9" order="9" selectInputs="true"/>
+  </Tools>
+</vzome:vZome>
