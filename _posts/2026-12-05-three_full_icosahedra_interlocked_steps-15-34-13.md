@@ -1,6 +1,6 @@
 ---
-title: three_full_icosahedra_interlocked_steps
-description: A 3D design created in vZome.  Use your mouse or touch to interact.
+title: Three interlocking icosahedra
+description: A step-by-step guide to assembling three interlocking Zometool icosahedra.
 image: https://www.nan.ma/vzome-sharing/2026/12/05/15-34-13-three_full_icosahedra_interlocked_steps/three_full_icosahedra_interlocked_steps.png
 published: true
 layout: vzome
@@ -12,18 +12,28 @@ layout: vzome
  
 {% endcomment %}
 
-A 3D design created in vZome.  Use your mouse or touch to interact.
+<p>Three Zometool icosahedra interlock without any extra connecting struts. All the struts are B0. Where the icosahedra meet, their struts press against each other and friction holds the assembly snugly in place.</p>
 
-<figure style="width: 87%; margin: 5%">
-  
-  <div style='display:flex;'><div style='margin: auto;'><vzome-viewer-previous label='prev step'></vzome-viewer-previous><vzome-viewer-next label='next step'></vzome-viewer-next></div></div>
-  <vzome-viewer style="width: 100%; height: 60dvh" indexed='true'
-        src="https://www.nan.ma/vzome-sharing/2026/12/05/15-34-13-three_full_icosahedra_interlocked_steps/three_full_icosahedra_interlocked_steps.vZome" >
-    <img  style="width: 100%"
-        src="https://www.nan.ma/vzome-sharing/2026/12/05/15-34-13-three_full_icosahedra_interlocked_steps/three_full_icosahedra_interlocked_steps.png" >
-  </vzome-viewer>
+<p>Rotate the finished model to see how the three icosahedra fit together. Select <strong>Show step-by-step</strong> to follow the assembly scenes. The assembly is tricky, so pay attention to how the struts are oriented and which strut goes through which opening.</p>
 
-  <figcaption style="text-align: center; font-style: italic;">
-    three_full_icosahedra_interlocked_steps
-  </figcaption>
-</figure>
+<style>
+  #scene-note {
+    height: 4.5rem;
+    overflow-y: auto;
+    margin: 0.5rem 0 0;
+    text-align: center;
+    white-space: pre-wrap;
+  }
+</style>
+
+<iframe id="assembly-viewer" title="Three interlocking icosahedra build steps"
+        style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; border: 0;"
+        src="{{ '/2026/12/05/15-34-13-three_full_icosahedra_interlocked_steps/viewer-frame.html' | relative_url }}"></iframe>
+<p id="scene-note" role="status"></p>
+
+<script>
+  document.querySelector("#assembly-viewer").addEventListener("scene-note-change", event => {
+    const note = document.querySelector("#scene-note");
+    note.textContent = event.detail;
+  });
+</script>

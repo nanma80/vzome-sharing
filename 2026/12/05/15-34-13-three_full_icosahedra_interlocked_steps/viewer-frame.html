@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interlocking icosahedra build steps</title>
+  <style>
+    html, body {
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      overflow: hidden;
+    }
+
+    zometool-instructions {
+      display: block;
+      width: 100%;
+      height: 100%;
+      min-height: 0;
+    }
+
+    zometool-instructions > img { width: 100%; }
+
+  </style>
+  <script type="module" src="https://www.vzome.com/modules/zometool.js"></script>
+</head>
+<body>
+  <zometool-instructions id="build-steps" module="assembly"
+      src="three_full_icosahedra_interlocked_steps.vZome">
+    <img src="three_full_icosahedra_interlocked_steps.png" alt="Three interlocking icosahedra">
+  </zometool-instructions>
+  <script type="module">
+    const viewer = document.querySelector("#build-steps");
+    const model = viewer.getAttribute("src");
+    const response = await fetch(model.replace(/\.vZome$/, ".shapes.json"));
+    if (!response.ok) throw new Error("Could not load build scene notes");
+    const { scenes } = await response.json();
+    const moduleName = viewer.getAttribute("module");
+    const first = scenes.findIndex(scene => scene.title === moduleName + " start");
+    const last = scenes.findIndex(scene => scene.title === moduleName + " end");
+
+    await customElements.whenDefined("zometool-instructions");
+    const root = viewer.shadowRoot;
+    let lastContent;
+
+    function showSceneNote() {
+      if (!root.querySelector(".step-controls")) return;
+      // The step counter is one-based within the assembly module.
+      const step = root.querySelector(".step-number")?.textContent;
+      const index = step ? first + Number(step) - 1 : last;
+      const content = scenes[index]?.content?.trim() || "";
+      if (content !== lastContent) {
+        lastContent = content;
+        window.frameElement?.dispatchEvent(new CustomEvent("scene-note-change", { detail: content }));
+      }
+    }
+
+    new MutationObserver(showSceneNote).observe(root, {
+      childList: true, subtree: true, characterData: true
+    });
+    showSceneNote();
+  </script>
+</body>
+</html>

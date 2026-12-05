@@ -5183,8 +5183,8 @@
     }
   } ],
   "scenes" : [ {
-    "title" : "",
-    "content" : "All struts are B0. Colors only show components. Pay attention to strut directions",
+    "title" : "assembly start",
+    "content" : "All struts are B0. Colors distinguish the three icosahedra. Watch the strut orientations.",
     "view" : {
       "width" : 19.893063,
       "position" : {
@@ -5286,7 +5286,7 @@
     "snapshot" : 1
   }, {
     "title" : "",
-    "content" : "Friction holds the structure together. The components can still move a bit. The structure has 3-fold rotational symmetry",
+    "content" : "Friction holds the icosahedra together, but they can still move a little. The assembly has threefold rotational symmetry.",
     "view" : {
       "width" : 19.893063,
       "position" : {
@@ -5388,7 +5388,7 @@
     "snapshot" : 10
   }, {
     "title" : "",
-    "content" : "Pay attention to which strut goes through which hole. The structure is stable with a snug fit",
+    "content" : "Check which strut passes through each opening. A snug fit keeps the assembly stable.",
     "view" : {
       "width" : 29.089323,
       "position" : {
@@ -5490,7 +5490,7 @@
     "snapshot" : 6
   }, {
     "title" : "",
-    "content" : "Finished",
+    "content" : "Assembly complete.",
     "view" : {
       "width" : 29.676968,
       "position" : {
@@ -5540,8 +5540,8 @@
     },
     "snapshot" : 5
   }, {
-    "title" : "",
-    "content" : "Nice and symmetric",
+    "title" : "assembly end",
+    "content" : "Finished assembly, viewed along its threefold symmetry axis.",
     "view" : {
       "width" : 29.676968,
       "position" : {
