@@ -12,35 +12,13 @@ layout: vzome
  
 {% endcomment %}
 
+<p><a lang="zh-CN" href="{{ '/2026/12/05/three-interlocking-icosahedra-zh/' | relative_url }}">简体中文</a></p>
+
 <p>Three Zometool icosahedra interlock without any extra connecting struts. All the struts are B0. Where the icosahedra meet, their struts press against each other and friction holds the assembly snugly in place.</p>
 
 <p>Rotate the finished model to see how the three icosahedra fit together. Select <strong>Show step-by-step</strong> to follow the assembly scenes. The assembly is tricky, so pay attention to how the struts are oriented and which strut goes through which opening.</p>
 
-<style>
-  #scene-note {
-    height: 4.5rem;
-    overflow-y: auto;
-    margin: 0.5rem 0 0;
-    text-align: center;
-    white-space: pre-wrap;
-  }
-
-  @media (max-width: 600px) {
-    #scene-note { height: 8rem; }
-  }
-</style>
-
-<iframe id="assembly-viewer" title="Three interlocking icosahedra build steps"
-        style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; border: 0;"
-        src="{{ '/2026/12/05/15-34-13-three_full_icosahedra_interlocked_steps/viewer-frame.html' | relative_url }}"></iframe>
-<p id="scene-note" role="status"></p>
-
-<script>
-  document.querySelector("#assembly-viewer").addEventListener("scene-note-change", event => {
-    const note = document.querySelector("#scene-note");
-    note.textContent = event.detail;
-  });
-</script>
+{% include interlocking-icosahedra-viewer.html title="Three interlocking icosahedra build steps" %}
 
 <h2>Extend the pattern</h2>
 

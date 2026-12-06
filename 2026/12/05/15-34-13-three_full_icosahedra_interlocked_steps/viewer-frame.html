@@ -31,6 +31,28 @@
   </zometool-instructions>
   <script type="module">
     const viewer = document.querySelector("#build-steps");
+    const chinese = new URLSearchParams(location.search).get("lang") === "zh-CN";
+    const chineseNotes = {
+      0: "所有杆件均为 B0。不同颜色用来区分三个正二十面体。注意杆件的朝向。",
+      2: "三个正二十面体靠摩擦力保持扣合，仍可稍微活动。整体具有三重旋转对称性。",
+      9: "注意每根杆要从哪个空隙穿过去。这时，三个正二十面体已经紧密扣合，整个结构也稳固了。",
+      5: "组装完成。",
+      11: "成品：沿三重旋转对称轴观察。"
+    };
+    const chineseControls = {
+      "Show step-by-step": "查看搭建步骤",
+      "Show Build Steps": "查看搭建步骤",
+      "Show finished design": "查看成品",
+      "First step": "第一步",
+      "Previous step": "上一步",
+      "Next step": "下一步",
+      "Last step": "最后一步"
+    };
+    if (chinese) {
+      document.documentElement.lang = "zh-CN";
+      document.title = "三个互锁的正二十面体：搭建步骤";
+      viewer.querySelector("img").alt = "三个互锁的正二十面体";
+    }
     const model = viewer.getAttribute("src");
     const response = await fetch(model.replace(/\.vZome$/, ".shapes.json"));
     if (!response.ok) throw new Error("Could not load build scene notes");
@@ -44,11 +66,25 @@
     let lastContent;
 
     function showSceneNote() {
-      if (!root.querySelector(".step-controls")) return;
+      const controls = root.querySelector(".step-controls");
+      if (!controls) return;
+      if (chinese) {
+        const mode = controls.querySelector(".mode-button, .step_switch__label");
+        const label = chineseControls[mode?.textContent.trim()];
+        if (label) mode.textContent = label;
+        for (const button of controls.querySelectorAll("button[tooltip]")) {
+          const tooltip = chineseControls[button.getAttribute("tooltip")];
+          if (tooltip) {
+            button.setAttribute("tooltip", tooltip);
+            button.setAttribute("aria-label", tooltip);
+          }
+        }
+      }
       // The step counter is one-based within the assembly module.
       const step = root.querySelector(".step-number")?.textContent;
       const index = step ? first + Number(step) - 1 : last;
-      const content = scenes[index]?.content?.trim() || "";
+      const scene = scenes[index];
+      const content = chinese ? chineseNotes[scene?.snapshot] || "" : scene?.content?.trim() || "";
       if (content !== lastContent) {
         lastContent = content;
         window.frameElement?.dispatchEvent(new CustomEvent("scene-note-change", { detail: content }));

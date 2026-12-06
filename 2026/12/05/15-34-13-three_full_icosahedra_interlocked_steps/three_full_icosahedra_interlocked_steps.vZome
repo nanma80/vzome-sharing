@@ -924,7 +924,7 @@
         <UpDirection x="-0.10572907328605652" y="0.8125994801521301" z="0.5731586217880249"/>
         <LookDirection x="0.436876505613327" y="-0.47982415556907654" z="0.7608611583709717"/>
       </ViewModel>
-      <content xml:space="preserve">Check which strut passes through each opening. A snug fit keeps the assembly stable.</content>
+      <content xml:space="preserve">Check which strut passes through each opening. At this stage, the icosahedra fit snugly together, so the assembly is stable.</content>
     </page>
     <page snapshot="6" title="">
       <ViewModel distance="65.9488525390625" far="131.8974609375" near="0.16487227380275726" parallel="false" stereoAngle="0.0" width="29.67696762084961">
