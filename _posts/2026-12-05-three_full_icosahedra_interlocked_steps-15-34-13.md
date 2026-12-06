@@ -24,6 +24,10 @@ layout: vzome
     text-align: center;
     white-space: pre-wrap;
   }
+
+  @media (max-width: 600px) {
+    #scene-note { height: 8rem; }
+  }
 </style>
 
 <iframe id="assembly-viewer" title="Three interlocking icosahedra build steps"
@@ -37,3 +41,18 @@ layout: vzome
     note.textContent = event.detail;
   });
 </script>
+
+<h2>Extend the pattern</h2>
+
+<p>This structure can be extended indefinitely to tile the plane.</p>
+
+<figure style="margin: 1rem 0; text-align: center;">
+  <a href="https://www.nan.ma/vzome-sharing/2026/12/04/three_full_icosahedra_interlocked_extended-16-49-36.html">
+    <img src="https://www.nan.ma/vzome-sharing/2026/12/04/16-49-36-three_full_icosahedra_interlocked_extended/three_full_icosahedra_interlocked_extended.png"
+         alt="Seven interlocking icosahedra, with six arranged in a hexagon around the central one"
+         width="643" height="643" style="display: block; width: 100%; max-width: 643px; height: auto; margin: 0 auto; aspect-ratio: 1; object-fit: cover;" loading="lazy">
+  </a>
+  <figcaption>Seven interlocking icosahedra. Click <a href="https://www.nan.ma/vzome-sharing/2026/12/04/three_full_icosahedra_interlocked_extended-16-49-36.html">here</a> to open the 3D model.</figcaption>
+</figure>
+
+<p><strong>Design:</strong> Tick Wang and Nan Ma.</p>
