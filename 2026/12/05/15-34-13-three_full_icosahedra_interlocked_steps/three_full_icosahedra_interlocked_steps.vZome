@@ -892,7 +892,7 @@
         <UpDirection x="-0.257108598947525" y="0.8641466498374939" z="0.43260473012924194"/>
         <LookDirection x="0.589767575263977" y="-0.21431386470794678" z="0.7786165475845337"/>
       </ViewModel>
-      <content xml:space="preserve">All struts are B0. Colors distinguish the three icosahedra. Watch the strut orientations.</content>
+      <content xml:space="preserve">All struts are B0. Colors distinguish the three components. Watch the strut orientations.</content>
     </page>
     <page snapshot="1" title="">
       <ViewModel distance="44.20683670043945" far="88.41349029541016" near="0.11051717400550842" parallel="false" stereoAngle="0.0" width="19.893062591552734">
@@ -908,7 +908,7 @@
         <UpDirection x="-0.23403725028038025" y="0.9227291941642761" z="0.3062710165977478"/>
         <LookDirection x="0.4266747534275055" y="-0.18558204174041748" z="0.8851616978645325"/>
       </ViewModel>
-      <content xml:space="preserve">Friction holds the icosahedra together, but they can still move a little. The assembly has threefold rotational symmetry.</content>
+      <content xml:space="preserve">Friction holds the components together, but they can still move a little. The assembly has threefold rotational symmetry.</content>
     </page>
     <page snapshot="10" title="">
       <ViewModel distance="64.64297485351562" far="129.28570556640625" near="0.16160757839679718" parallel="false" stereoAngle="0.0" width="29.089323043823242">
@@ -924,7 +924,7 @@
         <UpDirection x="-0.10572907328605652" y="0.8125994801521301" z="0.5731586217880249"/>
         <LookDirection x="0.436876505613327" y="-0.47982415556907654" z="0.7608611583709717"/>
       </ViewModel>
-      <content xml:space="preserve">Check which strut passes through each opening. At this stage, the icosahedra fit snugly together, so the assembly is stable.</content>
+      <content xml:space="preserve">Check which strut passes through each opening. At this stage, the components fit snugly together, so the assembly is stable.</content>
     </page>
     <page snapshot="6" title="">
       <ViewModel distance="65.9488525390625" far="131.8974609375" near="0.16487227380275726" parallel="false" stereoAngle="0.0" width="29.67696762084961">

@@ -5184,7 +5184,7 @@
   } ],
   "scenes" : [ {
     "title" : "assembly start",
-    "content" : "All struts are B0. Colors distinguish the three icosahedra. Watch the strut orientations.",
+    "content" : "All struts are B0. Colors distinguish the three components. Watch the strut orientations.",
     "view" : {
       "width" : 19.893063,
       "position" : {
@@ -5286,7 +5286,7 @@
     "snapshot" : 1
   }, {
     "title" : "",
-    "content" : "Friction holds the icosahedra together, but they can still move a little. The assembly has threefold rotational symmetry.",
+    "content" : "Friction holds the components together, but they can still move a little. The assembly has threefold rotational symmetry.",
     "view" : {
       "width" : 19.893063,
       "position" : {
@@ -5388,7 +5388,7 @@
     "snapshot" : 10
   }, {
     "title" : "",
-    "content" : "Check which strut passes through each opening. At this stage, the icosahedra fit snugly together, so the assembly is stable.",
+    "content" : "Check which strut passes through each opening. At this stage, the components fit snugly together, so the assembly is stable.",
     "view" : {
       "width" : 29.089323,
       "position" : {
