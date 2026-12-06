@@ -63,6 +63,28 @@
 
     await customElements.whenDefined("zometool-instructions");
     const root = viewer.shadowRoot;
+    const frame = window.frameElement;
+    if (frame) {
+      const squareCanvas = new ResizeObserver(([entry]) => {
+        const { width, height } = entry.target.getBoundingClientRect();
+        // Keep room for the viewer controls, whose height varies on phones.
+        const adjustment = width - height;
+        if (width > 0 && height > 0 && Math.abs(adjustment) >= 1) {
+          frame.style.height = Math.ceil(frame.getBoundingClientRect().height + adjustment) + "px";
+        }
+      });
+      const waitForCanvas = new MutationObserver(observeCanvas);
+
+      function observeCanvas() {
+        const canvas = root.querySelector("canvas");
+        if (!canvas) return;
+        waitForCanvas.disconnect();
+        squareCanvas.observe(canvas);
+      }
+
+      waitForCanvas.observe(root, { childList: true, subtree: true });
+      observeCanvas();
+    }
     let lastContent;
 
     function showSceneNote() {
