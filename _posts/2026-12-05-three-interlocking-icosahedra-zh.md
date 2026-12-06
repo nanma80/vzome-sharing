@@ -17,6 +17,8 @@ layout: vzome
 
 {% include interlocking-icosahedra-viewer.html title="三个互锁的正二十面体：搭建步骤" lang="zh-CN" %}
 
+{% include interlocking-icosahedra-photo.html alt="用蓝色、红色和黄色杆件搭成的三个互锁的正二十面体" caption="搭建完成的 Zometool 实物模型。" %}
+
 <h2>延伸搭建</h2>
 
 <p>这个结构可以无限延伸，铺满整个平面。</p>

@@ -20,6 +20,8 @@ layout: vzome
 
 {% include interlocking-icosahedra-viewer.html title="Three interlocking icosahedra build steps" %}
 
+{% include interlocking-icosahedra-photo.html alt="Three interlocked icosahedra built with blue, red, and yellow struts" caption="The finished Zometool build." %}
+
 <h2>Extend the pattern</h2>
 
 <p>This structure can be extended indefinitely to tile the plane.</p>
