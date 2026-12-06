@@ -14,7 +14,7 @@ layout: vzome
 
 <p><a lang="zh-CN" href="{{ '/2026/12/05/three-interlocking-icosahedra-zh/' | relative_url }}">简体中文</a></p>
 
-<p>Three Zometool icosahedra interlock without any extra connecting struts. All the struts are B0. Where the icosahedra meet, their struts press against each other and friction holds the assembly snugly in place.</p>
+<p>Three Zometool icosahedra interlock. Each has all 30 of its struts, and no extra struts connect the icosahedra. All the struts are B0. Where the icosahedra meet, their struts press against each other and friction holds the assembly snugly in place.</p>
 
 <p>Rotate the finished model to see how the three icosahedra fit together. Select <strong>Show step-by-step</strong> to follow the assembly scenes. The assembly is tricky, so pay attention to how the struts are oriented and which strut goes through which opening.</p>
 
