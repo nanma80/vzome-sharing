@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interlocking dodecahedra viewer</title>
+  <style>
+    html, body { height: 100%; margin: 0; }
+    body { position: relative; font: 14px system-ui, sans-serif; color: #041f2a; }
+    canvas { display: block; width: 100%; height: 100%; background: #eff7ff; touch-action: none; cursor: grab; }
+    canvas:active { cursor: grabbing; }
+    .controls { position: absolute; display: flex; gap: 4px; right: 8px; bottom: 8px; }
+    button {
+      min-width: 34px; min-height: 34px; padding: 4px 8px;
+      border: 1px solid #aabcc0; border-radius: 4px; background: #fff;
+      color: inherit; font: inherit; cursor: pointer;
+    }
+    button:focus-visible, canvas:focus-visible { outline: 2px solid #0085a1; outline-offset: -2px; }
+    #status { position: absolute; inset: 0; display: grid; place-content: center; margin: 16px; text-align: center; }
+    #status[hidden] { display: none; }
+  </style>
+  <script type="module" src="./viewer.js"></script>
+</head>
+<body>
+  <canvas tabindex="0" aria-label="Interactive model. Drag or use the arrow keys to rotate."></canvas>
+  <div class="controls" aria-label="Viewer controls">
+    <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+    <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+    <button type="button" id="reset">Reset view</button>
+  </div>
+  <p id="status" role="status">Loading 3D model…</p>
+</body>
+</html>
