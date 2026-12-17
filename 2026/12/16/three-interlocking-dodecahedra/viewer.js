@@ -2,8 +2,7 @@ import { models, shapes } from "./geometry.js";
 
 const canvas = document.querySelector("canvas");
 const status = document.querySelector("#status");
-const finished = new URLSearchParams(location.search).get("step") === "2";
-const model = models[Number(finished)];
+let step = new URLSearchParams(location.search).get("step") === "1" ? 1 : 2;
 // Match the strut and connector colors in the interlocking icosahedra guide.
 const strutColors = [[0, 142, 194], [255, 0, 0], [255, 255, 51]];
 const ballColor = [242, 242, 242];
@@ -87,10 +86,10 @@ function init() {
     return { buffer, count: values.length / 6, rgb: rgb.map(value => value / 255) };
   }
 
-  const buffers = [
+  const buffers = models.map(model => [
     buildBuffer(model.flat().filter(([kind]) => kind === 0), ballColor),
     ...model.map((component, i) => buildBuffer(component.filter(([kind]) => kind === 1), strutColors[i])),
-  ];
+  ]);
 
   let viewTurn = initialView;
   let zoom = 1;
@@ -106,8 +105,8 @@ function init() {
     gl.viewport(0, 0, size, size);
     gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
     gl.uniformMatrix3fv(view, false, viewTurn[0].flatMap((_, i) => viewTurn.map(row => row[i])));
-    gl.uniform1f(scale, zoom * (finished ? .070 : .118));
-    buffers.forEach(({ buffer, count, rgb }) => {
+    gl.uniform1f(scale, zoom * (step === 2 ? .070 : .118));
+    buffers[step - 1].forEach(({ buffer, count, rgb }) => {
       gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
       gl.vertexAttribPointer(pos, 3, gl.FLOAT, false, 24, 0);
       gl.vertexAttribPointer(normal, 3, gl.FLOAT, false, 24, 12);
@@ -152,6 +151,13 @@ function init() {
     viewTurn = initialView;
     draw();
   };
+
+  window.addEventListener("message", event => {
+    if (event.origin !== location.origin || event.source !== window.parent) return;
+    if (event.data?.type !== "dodecahedra-step" || ![1, 2].includes(event.data.step)) return;
+    step = event.data.step;
+    draw();
+  });
 
   new ResizeObserver(draw).observe(canvas);
   draw();
